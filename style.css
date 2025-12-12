@@ -1,0 +1,147 @@
+:root{
+  --bg:#F7F4FF;
+  --card:#FFFFFF;
+  --text:#2F2769;
+  --muted:#6B63A6;
+  --primary:#7B6CFF;
+  --primary2:#F0A6FF;
+  --line:#E5E0FF;
+  --shadow:0 12px 30px rgba(68, 55, 170, .15);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: "Tajawal", system-ui, -apple-system, Arial;
+  background: radial-gradient(circle at top, #FFFFFF 0%, var(--bg) 45%, #F3F0FF 100%);
+  color:var(--text);
+}
+
+a{color:inherit}
+.container{max-width:1100px;margin:0 auto;padding:18px}
+.topbar{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:14px 18px;border:1px solid var(--line);border-radius:18px;
+  background:rgba(255,255,255,.8);box-shadow:var(--shadow);
+  position:sticky;top:10px;backdrop-filter: blur(8px);
+}
+.brand{
+  display:flex;align-items:center;gap:10px;font-weight:800;
+}
+.brand .logo{
+  width:40px;height:40px;border-radius:14px;
+  background: linear-gradient(135deg,var(--primary),var(--primary2));
+  box-shadow:0 10px 24px rgba(123,108,255,.35);
+}
+.brand .name{font-size:18px}
+.nav{
+  display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end
+}
+.pill{
+  padding:8px 12px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;text-decoration:none;font-size:13px;
+}
+.pill:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(68,55,170,.12)}
+
+.hero{
+  margin-top:18px;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:16px;
+}
+.card{
+  background:rgba(255,255,255,.92);
+  border:1px solid var(--line);
+  border-radius:20px;box-shadow:var(--shadow);
+  padding:18px;
+}
+h1{margin:0 0 8px;font-size:28px}
+p{margin:0;color:var(--muted);line-height:1.7}
+
+.btn{
+  border:none;cursor:pointer;
+  padding:10px 16px;border-radius:999px;font-weight:700;
+  background:linear-gradient(135deg,var(--primary),var(--primary2));
+  color:#fff;box-shadow:0 12px 26px rgba(123,108,255,.35);
+  text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+}
+.btn:active{transform:translateY(1px)}
+.btn.secondary{
+  background:#fff;color:var(--primary);
+  border:1px solid var(--line);
+  box-shadow:none;
+}
+.btn.small{padding:8px 12px;font-size:13px}
+
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;
+}
+
+.thumb{
+  height:130px;border-radius:18px;border:2px solid transparent;
+  box-shadow:0 10px 24px rgba(0,0,0,.08);
+  cursor:pointer;position:relative;overflow:hidden;
+}
+.thumb.selected{border-color:#fff;outline:3px solid rgba(123,108,255,.35)}
+.thumb span{
+  position:absolute;bottom:10px;right:12px;
+  color:#fff;font-weight:800;font-size:12px;
+  text-shadow:0 0 10px rgba(0,0,0,.5);
+}
+
+.footerActions{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+  margin-top:14px;flex-wrap:wrap;
+}
+.note{font-size:12px;color:var(--muted)}
+
+.formRow{display:grid;gap:10px;margin-top:12px}
+input{
+  width:100%;padding:10px 12px;border-radius:14px;border:1px solid var(--line);
+  font-size:14px;outline:none;background:#fff;
+}
+input:focus{border-color:rgba(123,108,255,.7);box-shadow:0 0 0 3px rgba(123,108,255,.12)}
+
+.studioWrap{
+  display:grid;grid-template-columns: 1fr 320px;gap:14px;align-items:start;
+}
+@media (max-width: 920px){ .hero{grid-template-columns:1fr} .studioWrap{grid-template-columns:1fr} }
+
+.canvasBox{
+  background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);
+  padding:14px;
+}
+.canvasTop{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+  margin-bottom:10px;
+}
+.canvasTop .title{font-weight:900}
+canvas{
+  width:100%;max-width:720px;
+  border-radius:16px;border:1px solid var(--line);
+  background:#f2efff;
+}
+
+.tools{
+  background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);
+  padding:14px;
+}
+.tools h3{margin:0 0 10px;font-size:16px}
+.toolGroup{margin-bottom:12px;padding-bottom:12px;border-bottom:1px dashed var(--line)}
+.toolGroup:last-child{border-bottom:none}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.label{font-size:12px;color:var(--muted);margin-bottom:6px}
+select{
+  padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:#fff;
+}
+.kbd{font-size:12px;color:var(--muted)}
+.previewBox img{max-width:100%;border-radius:16px;border:1px solid var(--line)}
+
+body {
+  margin: 0;
+  font-family: 'Tajawal', sans-serif;
+
+  background-image: url("images1/background-main.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}

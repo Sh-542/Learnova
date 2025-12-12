@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Learnova | Final</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Tajawal',sans-serif;
+  height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429');
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.card{
+  background:rgba(255,255,255,.92);
+  border-radius:28px;
+  padding:40px 30px;
+  max-width:520px;
+  text-align:center;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+
+.logo{
+  font-size:30px;
+  font-weight:800;
+  color:#6c63ff;
+  margin-bottom:10px;
+}
+
+h1{
+  font-size:26px;
+  margin:10px 0;
+  color:#333;
+}
+
+.quote{
+  font-size:18px;
+  color:#555;
+  line-height:1.9;
+  margin:20px 0;
+}
+
+.footer{
+  font-size:14px;
+  color:#777;
+  margin-top:10px;
+}
+
+.actions{
+  display:flex;
+  justify-content:space-between;
+  margin-top:30px;
+}
+
+.btn{
+  border:none;
+  padding:12px 26px;
+  border-radius:30px;
+  cursor:pointer;
+  font-size:14px;
+}
+
+.btn.back{
+  background:#f0f1ff;
+  color:#555;
+}
+
+.btn.finish{
+  background:#6c63ff;
+  color:#fff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="logo">Learnova</div>
+
+  <h1>أبدعت ✨</h1>
+
+  <p class="quote">
+    التصميم ليس مجرد ألوان وأشكال،  
+    بل قصة تُروى… وإحساس يُخلق،  
+    وأثر يبقى في الذاكرة.
+  </p>
+
+  <p class="quote">
+    استمر في الإبداع،  
+    فكل فكرة جميلة تبدأ بخطوة شجاعة 🤍
+  </p>
+
+  <div class="footer">
+    شكرًا لاستخدامك منصة Learnova  
+    نتمنى لك تجربة تعليمية ملهمة
+  </div>
+
+  <div class="actions">
+    <button class="btn back" onclick="goBack()">⬅ رجوع</button>
+    <button class="btn finish" onclick="finish()">إنهاء ✓</button>
+  </div>
+
+</div>
+
+<script>
+function goBack(){
+  window.history.back();
+}
+
+function finish(){
+  alert("🌸 شكرًا لك! تم إكمال تجربة Learnova بنجاح 🌸");
+}
+</script>
+
+</body>
+</html>

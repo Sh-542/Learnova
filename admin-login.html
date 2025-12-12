@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Learnova | Login</title>
+
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="brand">
+      <div class="logo"></div>
+      <div class="name">Learnova</div>
+    </div>
+  </div>
+
+  <!-- Login Card -->
+  <div class="card" style="max-width:520px;margin:80px auto">
+
+    <h1 style="font-size:22px;margin-bottom:8px">تسجيل الدخول</h1>
+    <p>أدخلي  بريد إلكتروني وكلمة مرور للمتابعة.</p>
+
+    <form id="loginForm" class="formRow">
+
+      <input
+        id="email"
+        type="text"
+        placeholder="البريد الإلكتروني"
+      />
+
+      <input
+        id="password"
+        type="password"
+        placeholder="كلمة المرور"
+      />
+
+      <p
+        id="errorMsg"
+        style="display:none;color:red;font-size:13px"
+      >
+        ❌ الرجاء إدخال البريد الإلكتروني وكلمة المرور
+      </p>
+
+      <button type="submit" class="btn">
+        تسجيل الدخول
+      </button>
+
+    </form>
+  </div>
+
+</div>
+
+<script>
+  const form = document.getElementById("loginForm");
+  const email = document.getElementById("email");
+  const password = document.getElementById("password");
+  const errorMsg = document.getElementById("errorMsg");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    // تحقق بسيط جدًا
+    if (email.value.trim() === "" || password.value.trim() === "") {
+      errorMsg.style.display = "block";
+      return;
+    }
+
+    // حفظ حالة الدخول
+    localStorage.setItem("learnova_logged_in", "true");
+
+    // انتقال مباشر لصفحة التأكيد
+   window.location.href = "admin-confirm.html";
+  });
+</script>
+
+</body>
+</html>
